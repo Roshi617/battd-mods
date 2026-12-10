@@ -1,3 +1,6 @@
+## AI usage alert: Claude Opus 5.5 wrote this mod. This is too far vast of a project for me to do on my own. I am sorry if this disappoints you.
+
+
 Speedhack mod for BATTD.
 
 
